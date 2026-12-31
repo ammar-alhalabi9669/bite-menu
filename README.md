@@ -1,3 +1,3 @@
-# Bite menu
+# Moved
 
-منيو مطعم بايت: https://ammar-alhalabi9669.github.io/bite-menu/
+https://bite-burger.github.io/
